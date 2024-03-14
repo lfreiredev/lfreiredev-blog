@@ -2,9 +2,18 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer base {
+  html {
+    font-family: "Maven Pro Variable", system-ui, sans-serif;
+  }
+}
+
 @layer utilities {
   .bg-page {
     background-color: var(--aw-color-bg-page);
+  }
+  .bg-secondary-page {
+    background-color: var(--aw-color-bg-secondary-page);
   }
   .bg-dark {
     background-color: var(--aw-color-bg-page-dark);
@@ -17,6 +26,9 @@
   }
   .text-muted {
     color: var(--aw-color-text-muted);
+  }
+  .text-dark {
+    color: var(--aw-color-bg-page-dark);
   }
 }
 

@@ -11,18 +11,16 @@ export interface Props {
   metadata?: MetaData;
 }
 
-const { metadata, bgColor } = Astro.props;
+const { metadata, bgColor, headerIsTransparent } = Astro.props;
 
 ---
-
 <Layout metadata={metadata}>
   <slot name="header">
     <Header
       links={[
         { text: 'Home', href: '/' },
-        { text: 'About', href: '#about' },
-        { text: 'Resume', href: '#resume' },
-        { text: 'Blog', href: '#blog' },
+        { text: 'About', href: '/about' },
+        { text: 'Blog', href: '/blog' },
       ]}
       actions={[
         {
@@ -32,6 +30,7 @@ const { metadata, bgColor } = Astro.props;
       ]}
       isSticky
       showToggleTheme
+      isTransparent={headerIsTransparent}
     />
   </slot>
   <main class={bgColor}>

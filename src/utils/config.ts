@@ -139,7 +139,7 @@ const getAppBlog = () => {
     isEnabled: false,
     postsPerPage: 6,
     isRelatedPostsEnabled: false,
-    relatedPostsCount: 4,
+    relatedPostsCount: 2,
     post: {
       isEnabled: true,
       permalink: '/blog/%slug%',
