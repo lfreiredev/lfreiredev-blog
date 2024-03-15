@@ -11,8 +11,8 @@ tags:
 metadata:
   canonical: https://astrowind.vercel.app/get-started-website-with-astro-tailwind-css
 headings: [
-  { text: 'Nostra torquent consequat volutpat aliquet neque', slug: 'first-heading', depth: 2 },
-  { text: 'Praesent tellus ad sapien erat or', slug: 'sub-heading', depth: 3 },
+  { text: 'Nostra torquent consequat volutpat aliquet neque', slug: 'nostra-torquent-consequat-volutpat-aliquet-neque', depth: 2 },
+  { text: 'Praesent tellus ad sapien erat or', slug: 'praesent-tellus-ad-sapien-erat-or', depth: 3 },
 ]
 ---
 

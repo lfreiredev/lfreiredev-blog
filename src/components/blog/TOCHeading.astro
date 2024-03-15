@@ -3,11 +3,11 @@ const { heading } = Astro.props;
 ---
 
 <li>
-  <a href={'#' + heading.slug}>
+  <a class="text-md [&.active]:underline [&.active]:decoration-4 [&.active]:decoration-yellow-400" href={'#' + heading.slug}>
     {heading.text}
   </a>
   {heading.subheadings.length > 0 && (
-    <ul>
+    <ul class="pl-8">
       {heading.subheadings.map((subheading: any) => (
         <Astro.self heading={subheading} />
       ))}

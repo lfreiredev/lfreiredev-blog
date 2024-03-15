@@ -27,11 +27,43 @@ const toc = buildHierarchy(headings);
 ---
 
 {toc && toc.length > 0 && (
-  <nav class="article-toc">
+  <nav class="toc pt-8 sticky top-[140px] hidden md:block">
+    <h3 class="text-lg text-dark dark:text-white font-bold">Table of contents</h3>
     <ul>
       {toc.map((heading) => (
         <TOCHeading heading={heading} />
       ))}
     </ul>
   </nav>
+  <script>
+    const linkStarts = new WeakMap();
+    const linkEnds = new WeakMap();
+    
+    addIntersectionObserver();
+
+    function addIntersectionObserver() {
+      const observer = new IntersectionObserver((sections) => {
+        sections.forEach((section) => {
+          // const heading = section.target.querySelector('h2, h3, h4, h5');
+          // if (!heading) return;
+          // const id = heading.getAttribute('id');
+          const id = section.target.getAttribute('id');
+
+          // Get the link to this section's heading
+          const link = document.querySelector(`nav.toc li a[href="#${id}"]`);
+          if (!link) return;
+
+          // Add/remove the .active class based on whether the
+          // section is visible
+          const addRemove = section.intersectionRatio > 0 ? 'add' : 'remove';
+          link.classList[addRemove]('active');
+        });
+      });
+
+      // Observe all the sections of the article
+      document.querySelectorAll('article h2').forEach((section) => {
+        observer.observe(section);
+      });
+    }
+  </script>
 )}
