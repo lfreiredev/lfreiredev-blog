@@ -42,6 +42,9 @@ export interface Post {
 
   /**  */
   readingTime?: number;
+  
+  /** */
+  headings: any[];
 }
 
 export interface MetaData {

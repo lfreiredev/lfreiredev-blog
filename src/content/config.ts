@@ -60,6 +60,8 @@ const postCollection = defineCollection({
     author: z.string().optional(),
 
     metadata: metadataDefinition(),
+    
+    headings: z.array(z.any()).optional(),
   }),
 });
 
