@@ -25,7 +25,7 @@ const link = APP_BLOG?.post?.isEnabled ? getPermalink(post.permalink, 'post') : 
   {
     image && (
       <a class="relative block group" href={link ?? 'javascript:void(0)'}>
-        <div class="relative w-[400px] bg-gray-400 dark:bg-slate-700 rounded shadow-lg">
+        <div class="relative max-w-[400px] bg-gray-400 dark:bg-slate-700 rounded shadow-lg">
           {image && (
             <Image
               src={image}
