@@ -23,6 +23,8 @@ export interface Props {
 
 const { metadata = {} } = Astro.props;
 const { language, textDirection } = I18N;
+const showAnalytics = import.meta.env.ANALYTICS;
+const umamiWebsiteId = import.meta.env.UMAMI_WEBSITE_ID;
 ---
 
 <!doctype html>
@@ -38,6 +40,7 @@ const { language, textDirection } = I18N;
 
     <!-- Uncomment line below to activate View Transitions -->
     <!-- <ViewTransitions fallback="swap" /> -->
+    {showAnalytics === 'true' && <script defer src="http://bioboosthq.com/script.js" data-website-id={umamiWebsiteId}></script>}
   </head>
 
   <body class="antialiased text-default tracking-tight">

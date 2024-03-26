@@ -80,7 +80,7 @@ const { Content, headings } = post;
     <div class="flex max-w-5xl mx-auto gap-12 items-start">
       <div>
         <div
-          class="text-lg mx-auto px-6 sm:px-6 max-w-3xl 
+          class="text-lg mx-auto px-6 sm:px-6 max-w-5xl 
           prose prose-md dark:prose-invert prose-md prose-img:shadow-lg mt-8 prose-headings:scroll-mt-[80px]
           prose-headings:font-heading prose-headings:leading-tighter prose-headings:tracking-tighter prose-headings:font-bold prose-headings:bg-yellow-400 prose-headings:text-dark prose-headings:px-4 dark:prose-headings:text-black
           prose-a:text-primary dark:prose-a:text-blue-400 
@@ -88,7 +88,7 @@ const { Content, headings } = post;
         >
           {Content ? <Content /> : <Fragment set:html={post.content || ''} />}
         </div>
-        <div class="mx-auto px-6 sm:px-6 max-w-3xl mt-8 flex justify-between flex-col sm:flex-row">
+        <div class="mx-auto px-6 sm:px-6 max-w-5xl mt-8 flex justify-between flex-col sm:flex-row">
           <PostTags tags={post.tags} class="mr-5 rtl:mr-0 rtl:ml-5" />
           <SocialShare url={url} text={post.title} class="mt-5 sm:mt-1 align-middle text-gray-500 dark:text-slate-600" />
         </div>

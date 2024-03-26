@@ -22,18 +22,12 @@ const { metadata, bgColor, headerIsTransparent } = Astro.props;
         { text: 'About', href: '/about' },
         { text: 'Blog', href: '/blog' },
       ]}
-      actions={[
-        {
-          text: 'Let\'s talk',
-          href: '#',
-        },
-      ]}
       isSticky
       showToggleTheme
       isTransparent={headerIsTransparent}
     />
   </slot>
-  <main class={bgColor}>
+  <main style="min-height:calc(100vh - 205px)" class={bgColor}>
     <slot />
   </main>
   <slot name="footer">

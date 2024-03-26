@@ -5,6 +5,7 @@ import Content from 'src/components/widgets/Content.astro';
 import Header from 'src/components/widgets/Header.astro';
 import CallToAction from 'src/components/widgets/CallToAction.astro';
 import Steps from 'src/components/widgets/Steps.astro';
+import headshot from '~/assets/images/headshot_compressed.jpg';
 
 const metadata = {
   title: 'About us',
@@ -20,12 +21,6 @@ const { isDark = false } = Astro.props;
         { text: 'Home', href: '/' },
         { text: 'About', href: '/about' },
         { text: 'Blog', href: '/blog' },
-      ]}
-      actions={[
-        {
-          text: 'Let\'s talk',
-          href: '#',
-        },
       ]}
       isSticky
       showToggleTheme
@@ -55,7 +50,7 @@ const { isDark = false } = Astro.props;
       },
     ]}
     image={{
-      src: 'https://images.unsplash.com/photo-1491349174775-aaafddd81942?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80',
+      src: headshot,
       alt: 'Colorful Image',
       loading: 'eager',
     }}
@@ -163,17 +158,17 @@ const { isDark = false } = Astro.props;
   >
   </Features3>
 
-  <CallToAction
-    title="Let's work together"
-    subtitle="Ready to transform your business?"
-    actions={[{
-      variant:"primary",
-      text: 'Yes I am',
-      href: '/',
-    }]}
-  >
-    <Fragment slot="bg">
-      <div class="absolute inset-0 bg-page dark:bg-transparent"></div>
-    </Fragment>
-  </CallToAction>
+  <!--<CallToAction-->
+  <!--  title="Let's work together"-->
+  <!--  subtitle="Ready to transform your business?"-->
+  <!--  actions={[{-->
+  <!--    variant:"primary",-->
+  <!--    text: 'Yes I am',-->
+  <!--    href: '/',-->
+  <!--  }]}-->
+  <!--&gt;-->
+  <!--  <Fragment slot="bg">-->
+  <!--    <div class="absolute inset-0 bg-page dark:bg-transparent"></div>-->
+  <!--  </Fragment>-->
+  <!--</CallToAction>-->
 </Layout>

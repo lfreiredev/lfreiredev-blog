@@ -130,16 +130,16 @@ export const footerData = {
         { text: 'Blog', href: '/blog' },
       ],
     },
-    {
-      links: [
-        { text: 'Terms', href: getPermalink('/terms') },
-      ],
-    },
-    {
-      links: [
-        { text: 'Privacy Policy', href: getPermalink('/privacy') },
-      ],
-    },
+    // {
+    //   links: [
+    //     { text: 'Terms', href: getPermalink('/terms') },
+    //   ],
+    // },
+    // {
+    //   links: [
+    //     { text: 'Privacy Policy', href: getPermalink('/privacy') },
+    //   ],
+    // },
   ],
   socialLinks: [
     { ariaLabel: 'X', icon: 'tabler:brand-x', href: 'https://twitter.com/lfreiredev' },
