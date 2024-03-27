@@ -40,7 +40,7 @@ const umamiWebsiteId = import.meta.env.UMAMI_WEBSITE_ID;
 
     <!-- Uncomment line below to activate View Transitions -->
     <!-- <ViewTransitions fallback="swap" /> -->
-    <script src="http://bioboosthq.com/script.js" data-website-id={umamiWebsiteId}></script>
+    {showAnalytics === 'true' && <script src="http://bioboosthq.com/script.js" data-website-id={umamiWebsiteId}></script>}
   </head>
 
   <body class="antialiased text-default tracking-tight">
