@@ -6,7 +6,7 @@ excerpt: I've spent a big chunk of my developer career working remotely. This po
 tags:
   - remote-work
 metadata:
-  canonical: https://astrowind.vercel.app/embracing-remote-work
+  canonical: https://www.lfreiredev.com/embracing-remote-work
 headings: [
   { text: 'Transitioning to Remote Work', slug: 'transitioning-to-remote-work', depth: 2 },
   { text: 'Setting Up Your Remote Workspace', slug: 'setting-up-your-remote-workspace', depth: 2 },
