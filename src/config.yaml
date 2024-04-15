@@ -1,6 +1,6 @@
 site:
   name: LFREIREDEV
-  site: 'https://astrowind.vercel.app'
+  site: 'https://www.lfreiredev.com'
   base: '/'
   trailingSlash: false
 
@@ -11,7 +11,7 @@ metadata:
   title:
     default: LFREIREDEV
     template: '%s — LFREIREDEV'
-  description: "\U0001F680 Suitable for Startups, Small Business, Sass Websites, Professional Portfolios, Marketing Websites, Landing Pages & Blogs."
+  description: "Full Stack engineer based in Lisbon, Portugal with 5 years of experience and a Computer Software Engineering degree. I transform businesses, one tool at a time."
   robots:
     index: true
     follow: true
