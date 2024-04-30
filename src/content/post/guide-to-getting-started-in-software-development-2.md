@@ -1,8 +1,8 @@
 ---
 draft: false
-publishDate: 2024-04-09T00:00:00Z
+publishDate: 2024-04-30T00:00:00Z
 title: 'Guide to Getting Started in Software Development - Part 2'
-excerpt: This guide to getting started in software development will help you focus on the essentials instead of going after buzzwords
+excerpt: This guide to getting started in software development will help you focus on the essentials instead of going after buzzwords - Part 2
 tags:
   - software-development
 metadata:
