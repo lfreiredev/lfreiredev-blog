@@ -1,17 +1,17 @@
 import { renderers } from './renderers.mjs';
-import { manifest } from './manifest_voWcQk09.mjs';
+import { manifest } from './manifest_RiEk2yLa.mjs';
 import * as serverEntrypointModule from '@astrojs/netlify/ssr-function.js';
 import { onRequest } from './_noop-middleware.mjs';
 
 const _page0 = () => import('./chunks/generic_BJxGiNiB.mjs');
-const _page1 = () => import('./chunks/404_CU4vhja7.mjs');
-const _page2 = () => import('./chunks/about_DOizSBSu.mjs');
-const _page3 = () => import('./chunks/rss_B138maUo.mjs');
-const _page4 = () => import('./chunks/_.._EF_h_nRT.mjs');
-const _page5 = () => import('./chunks/_.._BdlojZ-W.mjs');
-const _page6 = () => import('./chunks/_.._D2ScbLdT.mjs');
-const _page7 = () => import('./chunks/index_DpxN27Xd.mjs');
-const _page8 = () => import('./chunks/index_BMvwoznl.mjs');
+const _page1 = () => import('./chunks/404_D4F-3ibN.mjs');
+const _page2 = () => import('./chunks/about_Hdl9XXxj.mjs');
+const _page3 = () => import('./chunks/rss_I_bI52N9.mjs');
+const _page4 = () => import('./chunks/_.._D5PrIHBR.mjs');
+const _page5 = () => import('./chunks/_.._D_VNP8vR.mjs');
+const _page6 = () => import('./chunks/_.._e0S8DFY4.mjs');
+const _page7 = () => import('./chunks/index_D5Aio1t3.mjs');
+const _page8 = () => import('./chunks/index_BWAMG1Lf.mjs');
 const pageMap = new Map([
     ["node_modules/astro/dist/assets/endpoint/generic.js", _page0],
     ["src/pages/404.astro", _page1],
@@ -30,7 +30,7 @@ const _manifest = Object.assign(manifest, {
     middleware: onRequest
 });
 const _args = {
-    "middlewareSecret": "c6484401-b1a6-4131-8227-606af252b3d3"
+    "middlewareSecret": "9ac57e7a-5895-4baf-8c77-e0ceec20a800"
 };
 const _exports = serverEntrypointModule.createExports(_manifest, _args);
 const __astrojsSsrVirtualEntry = _exports.default;

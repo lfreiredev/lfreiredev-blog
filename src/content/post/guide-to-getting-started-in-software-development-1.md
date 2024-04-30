@@ -81,4 +81,4 @@ Last, but not least, community resources. I dare to say software development wou
 
 ---
 
-In the next chapter, I’ll be talking about the importance of building projects, finding a mentor, finding job opportunities and how to keep up with the industry by continuously learning and growing.
+[In the next chapter](https://www.lfreiredev.com/guide-to-getting-started-in-software-development-2), I’ll be talking about the importance of building projects, finding a mentor, finding job opportunities and how to keep up with the industry by continuously learning and growing.

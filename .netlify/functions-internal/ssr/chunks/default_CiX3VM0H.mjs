@@ -1,4 +1,4 @@
-const _default = new Proxy({"src":"/_astro/default.BOHV0qv1.png","width":2400,"height":1256,"format":"png"}, {
+const _default = new Proxy({"src":"/_astro/default.CCImU4VL.png","width":1186,"height":757,"format":"png"}, {
 						get(target, name, receiver) {
 							if (name === 'clone') {
 								return structuredClone(target);
