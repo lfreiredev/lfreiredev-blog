@@ -1,36 +1,32 @@
 ---
 import Layout from '~/layouts/Layout.astro';
-import Header from '~/components/widgets/Header.astro';
-import Footer from '~/components/widgets/Footer.astro';
-
-import { footerData } from '~/navigation';
+import LauncherDock from '~/components/ui/LauncherDock.astro';
+import { getHomePermalink } from '~/utils/permalinks';
 
 import type { MetaData } from '~/types';
 
 export interface Props {
   metadata?: MetaData;
+  showLauncher?: boolean;
+  showBackLink?: boolean;
 }
 
-const { metadata, bgColor, headerIsTransparent } = Astro.props;
+const { metadata, bgColor, showLauncher = true, showBackLink = true } = Astro.props;
 
 ---
 <Layout metadata={metadata}>
-  <slot name="header">
-    <Header
-      links={[
-        { text: 'Home', href: '/' },
-        { text: 'About', href: '/about' },
-        { text: 'Blog', href: '/blog' },
-      ]}
-      isSticky
-      showToggleTheme
-      isTransparent={headerIsTransparent}
-    />
-  </slot>
-  <main style="min-height:calc(100vh - 141px)" class={bgColor}>
+  <main class={['min-h-[100dvh]', showLauncher ? 'pb-[50px]' : '', bgColor].filter(Boolean).join(' ')}>
+    {showBackLink && (
+      <div class="relative z-10 mx-auto w-full max-w-6xl px-6 pt-6">
+        <a
+          class="inline-flex items-center gap-2 rounded-full border border-white/70 bg-white/80 px-4 py-2 text-xs font-semibold uppercase tracking-[0.25em] text-page shadow-sm backdrop-blur dark:border-white/10 dark:bg-slate-950/80"
+          href={getHomePermalink()}
+        >
+          ← Back to home
+        </a>
+      </div>
+    )}
     <slot />
   </main>
-  <slot name="footer">
-    <Footer {...footerData} />
-  </slot>
+  {showLauncher && <LauncherDock />}
 </Layout>

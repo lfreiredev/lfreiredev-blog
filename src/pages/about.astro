@@ -13,7 +13,7 @@ const metadata = {
 const { isDark = false } = Astro.props;
 ---
 
-<Layout metadata={metadata} bgColor="bg-secondary-page" headerIsTransparent={false}>
+<Layout metadata={metadata} bgColor="bg-secondary-page">
   <Fragment slot="announcement"></Fragment>
   <Fragment slot="header">
     <Header
@@ -41,11 +41,11 @@ const { isDark = false } = Astro.props;
         },
       },
       {
-        icon: 'tabler:brand-x',
+        icon: 'tabler:brand-github',
         callToAction: {
           target: '_blank',
-          text: 'Twitter',
-          href: 'https://twitter.com/lfreiredev',
+          text: 'GitHub',
+          href: 'https://github.com/lfreiredev',
         },
       },
     ]}
