@@ -17,96 +17,85 @@ headings: [
   { text: 'Conclusion', slug: 'conclusion', depth: 2 },
 ]
 ---
-I have been working remotely since 2020, right after COVID-19 started to spread across the World. As I started working as a software developer in 2018, I spent more time working remotely than in an office.
+I have been working remotely since early 2020. Since I began my software engineering career in 2018, I’ve spent more time remote than in an office.
 
-Not only due to the COVID-19 pandemic, but remote work has increased in popularity over the years. According to [this Forbes article](https://www.forbes.com/advisor/business/remote-work-statistics/) - **As of 2023, 12.7% of full-time employees work from home, while 28.2% work a hybrid model** and **By 2025, 32.6 million Americans will work remote**. Even with this growth, many jobs still don't require physical presence but oblige workers to go to the offices.
-
-In this article I'll go through my experience as a remote worker, how I manage my work-life balance and some of the challenges I've overcome.
-
+Remote work has grown well beyond the COVID-19 pandemic, even though many jobs still require office attendance despite not needing physical presence. In this article, I share my experience as a remote worker, how I manage work-life balance, and the challenges I’ve had to overcome.
 
 ## Transitioning to Remote Work
 
-Although I started to work remotely due to the lockdowns that happened at the beginning of January 2020, it would end up happening anyway. During my last year working in an office, I had a burnout, and that led to a long sequence of days counting the time for me to leave the office.
+Although I started working remotely during the early 2020 lockdowns, it would have happened eventually. In my last year in the office, I burned out. Looking back, the routine of waking up, commuting, working all day, and commuting back home was what wore me down — along with my anxious background.
 
-It had nothing to do with colleagues or with the work itself. Looking back, the exact routine of waking up, getting ready, driving to work, spending all day working and driving back home in the evening is what got me that burnout - that and, obviously, my anxious background.
-
-Since the majority of our company started to work remotely for the first time, at the same time, we initially struggled to get our workflow and communications in place. It was especially difficult for newcomers because they knew nothing about the projects they would be working on, their coworkers, the company culture, etc.
-
+Since most of the company went remote at the same time, we initially struggled to get workflows and communication in place. It was especially difficult for newcomers who were still learning the projects, the people, and the culture.
 
 ## Setting Up Your Remote Workspace
 
-Working remotely doesn't necessarily mean working from home. But that's my personal experience and where I'm basing my article.
+Working remotely doesn’t necessarily mean working from home. But that’s my personal experience, and it’s what I’m basing this article on.
 
-When the lockdowns happened, I was living in a small house with one bedroom and one living/dining room. I had no space for my home office. I worked at the same table I ate my meals and anyone close to me knows that was my biggest challenge. Working from home makes it harder to separate work and personal life, let alone having to work at the same table you dine.
+When the lockdowns happened, I lived in a small house with one bedroom and a living/dining room. I had no space for a home office. I worked at the same table I ate my meals, and anyone close to me knows that was my biggest challenge. Working from home makes it harder to separate work and personal life — especially when you work at the same table you eat at.
 
-Fast forward 2 years and I'm now living in a house that has a dedicated space for my home office. People tend to overlook fancy items instead of focusing on creating a productive work environment. It’s the simple things that make your remote workspace special, such as having a dedicated space, investing in ergonomic furniture and minimizing clutter.
+Fast forward two years and I’m now living in a house with a dedicated workspace. People tend to overlook the basics and focus on fancy items instead of creating a productive environment. It’s the simple things that matter: a dedicated space, ergonomic furniture, and minimal clutter.
 
-Yes, a _RGB gaming keyboard is fun and stuff_  - but it won’t help you set up your work environment.
-
+Yes, RGB keyboards are fun — but they won’t fix a work setup that doesn’t support you.
 
 ## Managing Work-Life Balance
 
-Managing work-life balance is probably the hardest thing to do when it comes to remote work.
+Managing work-life balance is the hardest part of remote work.
 
-Picture this: you go to an office, work your 9-5, and come back home. **The commute to work is a boundary set to distinguish your work life from your personal life.** That doesn’t happen when you’re working in a room next to where you slept. And that’s okay, as long as you know how to separate both things.
+Picture this: you go to an office, work your 9–5, and go back home. The commute creates a boundary between work and personal life. That doesn’t happen when your office is a room next to where you sleep. That’s okay, as long as you know how to separate the two.
 
-I had that struggle when I started working remotely. Endless nights coding, having lunch while at the computer, skipping meals. So I know how bad those habits can be and that you should set boundaries to avoid getting burnt out.
+I struggled with this when I started working remotely: endless nights coding, lunch at the computer, and skipping meals. I know how bad those habits can be, and I learned to set boundaries to avoid burning out.
 
-A few of the boundaries I’ve been setting are:
+A few of the boundaries I use:
 
 * When I finish work or my family arrives home, I close my laptop and call it a day.
-* Taking at least a full hour away from the computer for lunch. It doesn’t mean I eat for an hour, but I can watch an episode, play with my dog or do house chores.
-* Keep my eating schedule somewhat rigid - meaning I won’t have lunch at noon today and at 3 pm tomorrow. Consistency is key.
+* I take at least a full hour away from the computer for lunch. It doesn’t mean I’m eating for an hour — I might watch an episode, play with my dog, or do chores.
+* I keep my eating schedule consistent. Consistency is key.
 
-No one is perfect and I'm far from it. But these boundaries help set the mood for the day so I can be productive when I'm actually working.
-
+No one is perfect and I’m far from it. But these boundaries help set the tone for the day so I can be productive when I’m actually working.
 
 ## Communication and Collaboration
 
-Working remotely allows teams to communicate asynchronously.
+Remote work allows teams to communicate asynchronously.
 
-The problem is when they don’t communicate at all. It’s easy for each employee to get lost in his “own world” and forget to communicate with his colleagues. Whether a simple status message or asking a question, it’s super important to communicate fluently with your coworkers.
+The problem is when they don’t communicate at all. It’s easy for each person to get lost in their own world and forget to communicate with teammates. Whether it’s a simple status message or asking a question, it’s important to communicate clearly.
 
-In my honest opinion, there’s no such thing as the _best_ tool for asynchronous communication. We have Microsoft Teams, Slack, Discord (and maybe WhatsApp?) - each with its set of features that fit some specific use cases.
+There’s no single best tool for async communication. We have Microsoft Teams, Slack, Discord (and maybe WhatsApp) — each with features that fit different use cases.
 
-Above all tools and techniques, communicating as soon as you feel like it is the most important thing. And by this, I don’t mean to ask for immediate help every time you struggle with something. But you shouldn’t refrain from sending a message when you feel like it. Any time, to anyone. That’s the biggest perk of asynchronous communication.
+Above all, communicating as soon as it’s useful is the most important thing. I don’t mean asking for immediate help every time you struggle, but you shouldn’t refrain from sending a message when you need to. Any time, to anyone. That’s the biggest perk of async communication.
 
-Now go send that message you’ve been delaying for the past 3 days (but read this until the end!).
-
+Now go send that message you’ve been delaying for the past three days (but read this until the end!).
 
 ## Overcoming Challenges
 
-Besides the transition to remote work, learning how to manage the work-life balance and overcoming communication issues, other challenges may arise during remote work. Examples of that are:
+Beyond the initial transition, work-life balance, and communication issues, other challenges can arise:
 
-* **Distractions at home:** household chores, family members, pets, TV screens. All these are possible distractions that can quickly make your work day unproductive;
-* **Isolation:** although I haven’t experienced this personally, many remote workers complain they get lonely as a result of not having any face-to-face interaction;
-* **Connectivity issues:** yes, working from home normally means you’re relying on some crappy internet package you have for your household. I have a full chapter of stories related to connectivity issues with my provider;
-* **Call fatigue:** remote workers might experience this if they spend all day doing voice/video calls with colleagues or clients. Client meetings are harder to juggle, but please keep the meetings with your colleagues to a bare minimum.
+* **Distractions at home:** household chores, family members, pets, TV screens.
+* **Isolation:** some remote workers feel lonely without face-to-face interaction.
+* **Connectivity issues:** working from home can mean relying on unreliable internet.
+* **Call fatigue:** back-to-back voice/video calls can be exhausting.
 
-If you’re going through any of these challenges, remember you’re not alone. More, it’s on you to overcome any challenge you might have.
+If you’re going through any of these challenges, remember you’re not alone. More importantly, it’s on you to overcome them.
 
-Taking the examples above, overcoming distractions at home takes discipline and consistency. No one is perfect but having a schedule and setting your priorities straight is halfway through not falling for distractions. Isolation is the most personal challenge you can have. Everyone is different and deals with this kind of isolation differently. It’s not a problem for me, I love working at home, in silence or with my dog barking at the mailman.
+For example, overcoming distractions takes discipline and consistency. Isolation is more personal — everyone handles it differently. It’s not a problem for me; I love working at home in silence (or with my dog barking at the mailman).
 
-I could keep on, but you get the point. For every challenge, it’s up to you to find a solution to overcome it.
-
+I could keep going, but you get the point. For every challenge, it’s up to you to find a solution that works for you.
 
 ## Benefits of Remote Work
 
-As with everything in life, remote work is not only filled with challenges and obstacles. On the contrary, it has many benefits, both for employers and employees.
+Remote work isn’t only filled with challenges. It has many benefits — for both employers and employees.
 
-Of all the benefits that can be discussed, the ones I’ve personally experienced are flexibility, productivity and geographical independence. We talked about flexibility already - I have more control over my schedule, enabling me to balance work with personal obligations, such as childcare, house chores or even hobbies.
+The benefits I’ve experienced most are flexibility, productivity, and geographical independence. Flexibility gives me more control over my schedule, letting me balance work with personal obligations like childcare, house chores, or hobbies.
 
-Productivity is a very personal one. I know people who prefer to work in an open space office, with lots of crosstalk, colleagues passing by and several breaks for coffee, cigars, lunch, snacks, etc. And then there are people like me, who find their most productive selves working remotely at home, in silence and free from uncontrollable distractions. It’s just me and my laptop. Oh, and my dog!
+Productivity is personal. Some people thrive in open offices with lots of buzz, while others (like me) do their best work at home, in silence, free from distractions. It’s just me and my laptop — and my dog.
 
-Last but not least, geographical independence is a BIG benefit of remote work. By not being tied to an office, you can work (within reasonable time zones) anywhere in the world. As an employee, you expand the pool of options you have to find work. And as a company, you’re able to find talent anywhere in the world. This generates more competitiveness but also culturization and different perspectives.
-
+Last but not least, geographical independence is a big benefit. If you’re not tied to an office, you can work (within reasonable time zones) anywhere in the world. As an employee, you have more options. As a company, you can hire talent anywhere. That brings more competitiveness, but also more diversity in perspectives.
 
 ## Conclusion
 
-There's no doubt I'm a big preacher for remote work because, in my honest opinion, the benefits far outweigh the challenges. To me, the freedom and independence it gives me is unmatched compared to working in an office. Being geographically independent opened up many doors and allowed me to experience different work cultures and meet new people.
+There’s no doubt I’m a big advocate for remote work. In my experience, the benefits far outweigh the challenges. The freedom and independence are unmatched compared to working in an office.
 
-At the same time, I'm well aware remote work isn't for everyone. It vastly depends on your goals, your personality and the type of environment you prefer to work with.
+At the same time, I’m well aware remote work isn’t for everyone. It depends on your goals, your personality, and the environment where you do your best work.
 
-To finish this one off, if you're curious about remote work but are afraid to make the full switch, ask your employer if you can try it for a week. Not everything will be perfect and need adjustments, but you can get a feel if it's for you or not.
+If you’re curious about remote work but hesitant to make the full switch, ask your employer if you can try it for a week. Not everything will be perfect and you’ll need adjustments, but you can get a feel for whether it’s for you.
 
-**If you've been working remotely, what's your experience been like? Any advice for newcomers?**
+**If you’ve been working remotely, what’s your experience been like? Any advice for newcomers?**
