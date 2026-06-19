@@ -1,174 +1,125 @@
 ---
-import Features3 from '~/components/widgets/Features3.astro';
 import Layout from '~/layouts/PageLayout.astro';
-import Content from 'src/components/widgets/Content.astro';
-import Header from 'src/components/widgets/Header.astro';
-import CallToAction from 'src/components/widgets/CallToAction.astro';
-import Steps from 'src/components/widgets/Steps.astro';
+import { Icon } from 'astro-icon/components';
 import headshot from '~/assets/images/headshot_compressed.jpg';
 
 const metadata = {
-  title: 'About us',
+  title: 'About',
 };
-const { isDark = false } = Astro.props;
 ---
 
-<Layout metadata={metadata} bgColor="bg-secondary-page">
-  <Fragment slot="announcement"></Fragment>
-  <Fragment slot="header">
-    <Header
-      links={[
-        { text: 'Home', href: '/' },
-        { text: 'About', href: '/about' },
-        { text: 'Blog', href: '/blog' },
-      ]}
-      isSticky
-      showToggleTheme
-      isTransparent={false}
-    />
-  </Fragment>
+<Layout metadata={metadata} bgColor="bg-page">
+  <section class="relative min-h-[100dvh] overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(250,204,21,0.18),_transparent_55%),radial-gradient(circle_at_20%_20%,_rgba(59,130,246,0.15),_transparent_55%),linear-gradient(140deg,_rgba(15,23,42,0.04),_rgba(148,163,184,0.05))] dark:bg-[radial-gradient(circle_at_top,_rgba(250,204,21,0.08),_transparent_55%),radial-gradient(circle_at_20%_20%,_rgba(56,189,248,0.15),_transparent_55%),linear-gradient(140deg,_rgba(2,6,23,0.6),_rgba(15,23,42,0.8))]"></div>
 
-  <Content
-    id="about"
-    columns={3}
-    items={[
-      {
-        icon: 'tabler:brand-linkedin',
-        callToAction: {
-          target: '_blank',
-          text: 'LinkedIn',
-          href: 'https://www.linkedin.com/in/lfreiredev/',
-        },
-      },
-      {
-        icon: 'tabler:brand-github',
-        callToAction: {
-          target: '_blank',
-          text: 'GitHub',
-          href: 'https://github.com/lfreiredev',
-        },
-      },
-    ]}
-    image={{
-      src: headshot,
-      alt: 'Colorful Image',
-      loading: 'eager',
-    }}
-  >
-    <Fragment slot="content">
-      <h2 class="text-2xl font-bold tracking-tight dark:text-white sm:text-3xl mb-2">About me</h2>
-      <p>
-        Welcome to my journey. My work is a testament to my commitment to help businesses improve their internal tooling and optimize processes.
-      </p>
-      <br />
-      <p>
-        Besides helping businesses, I'm passionate about learning new things and I enjoy hanging out with friends and family.
-      </p>
-      <br />
-      <p>If you're curious to know me better, you can follow me:</p>
-    </Fragment>
-  </Content>
+    <div class="relative z-10 mx-auto max-w-4xl px-6 pt-20 pb-8 space-y-6">
+      <div class="rounded-2xl border border-white/70 bg-white/80 p-8 shadow-xl backdrop-blur dark:border-white/10 dark:bg-slate-950/80">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
+          <img
+            src={headshot.src}
+            width={headshot.width}
+            height={headshot.height}
+            alt="Leonardo Freire"
+            class="h-28 w-28 rounded-2xl object-cover object-[50%_35%] shrink-0"
+            loading="eager"
+          />
+          <div class="space-y-3">
+            <p class="text-xs uppercase tracking-[0.35em] text-muted">About me</p>
+            <h1 class="text-3xl font-bold text-page">Leonardo Freire</h1>
+            <p class="text-base text-muted">
+              I'm a software engineer based in Lisbon. I build web platforms, internal tools, and business applications with a focus on reliability, usability, and long-term maintainability.
+            </p>
+            <p class="text-base text-muted">
+              Over the past several years, I've worked across product teams, client projects, and internal platforms — often turning messy workflows into tools people actually enjoy using.
+            </p>
+            <div class="flex gap-3 pt-1">
+              <a
+                href="https://www.linkedin.com/in/lfreiredev/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/70 bg-white/60 px-4 py-2 text-sm font-medium text-page shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:shadow-md dark:border-white/10 dark:bg-slate-900/60"
+              >
+                <Icon name="tabler:brand-linkedin" class="h-4 w-4" />
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/lfreiredev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 rounded-xl border border-white/70 bg-white/60 px-4 py-2 text-sm font-medium text-page shadow-sm backdrop-blur transition hover:-translate-y-0.5 hover:shadow-md dark:border-white/10 dark:bg-slate-900/60"
+              >
+                <Icon name="tabler:brand-github" class="h-4 w-4" />
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <Steps
-    id="resume"
-    title="Work experience"
-    items={[
-      {
-        title:
-          'Full Stack Software Developer <br /> <span class="font-normal">The Premier League, Remote</span> <br /> <span class="text-sm font-normal">2022 - Present</span>',
-        description: `Joined the Premier League as an independent contractor. Began and am still working on a
-          project from scratch whose goal is to group and improve multiple tools used inside the
-          organization.`,
-        icon: 'tabler:briefcase',
-      },
-      {
-        title:
-          'Full Stack Software Developer <br /> <span class="font-normal">Freelancer, Remote</span> <br /> <span class="text-sm font-normal">2019 - Present</span>',
-        description: `Opted to work as a freelancer to expand my knowledge and experience in web and mobile
-          applications development. Since the begin, I have worked on 5 different projects: a radio
-          mobile application, a blog web application, a video streaming web application, an animal shelter CMS application, web
-          development for Adobe extensions and a backoffice to help the processes of a Portuguese
-          surprise escapades company.`,
-        icon: 'tabler:briefcase',
-      },
-      {
-        title:
-          'Software Developer <br /> <span class="font-normal">Glintt Global, Lisbon, Portugal</span> <br /> <span class="text-sm font-normal">2018 - 2022</span>',
-        description: `Joined this Portuguese technological company after graduating, to begin applying my
-          knowledge in a professional environment. Started by working on several small projects: a
-          mobile application for internal use at some refineries in Portugal; the backend that
-          supported a mobile application for clients that used GALP fuel stations; the backend for a
-          web application that assigned discounts to electricity and/or natural gas users in Portugal.
-          After that, started a project that consists of a mobile application and respective website
-          that promotes well being and positive habits in companies. Finished as the lead developer
-          at this project.`,
-        icon: 'tabler:briefcase',
-      },
-    ]}
-    classes={{ container: 'max-w-4xl' }}
-  >
-    <Fragment slot="bg">
-      <div class="absolute inset-0 bg-page dark:bg-transparent"></div>
-    </Fragment>
-  </Steps>
+      <div class="rounded-2xl border border-white/70 bg-white/80 p-8 shadow-xl backdrop-blur dark:border-white/10 dark:bg-slate-950/80">
+        <p class="text-xs uppercase tracking-[0.35em] text-muted mb-6">Work experience</p>
+        <div class="space-y-6">
+          <div class="flex gap-4">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-yellow-300 text-dark mt-0.5">
+              <Icon name="tabler:briefcase" class="h-5 w-5" />
+            </span>
+            <div>
+              <p class="font-semibold text-page">Full Stack Software Developer</p>
+              <p class="text-sm text-muted">The Premier League, Remote · 2022 – Present</p>
+              <p class="mt-2 text-sm text-muted">
+                Joined the Premier League as an independent contractor. Began and am still working on a project from scratch whose goal is to group and improve multiple tools used inside the organization.
+              </p>
+            </div>
+          </div>
+          <div class="border-t border-white/60 pt-6 dark:border-white/10 flex gap-4">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-yellow-300 text-dark mt-0.5">
+              <Icon name="tabler:briefcase" class="h-5 w-5" />
+            </span>
+            <div>
+              <p class="font-semibold text-page">Full Stack Software Developer</p>
+              <p class="text-sm text-muted">Freelancer, Remote · 2019 – Present</p>
+              <p class="mt-2 text-sm text-muted">
+                Opted to work as a freelancer to expand my knowledge and experience in web and mobile applications development. Since the beginning, I have worked on 5 different projects: a radio mobile application, a blog web application, a video streaming web application, an animal shelter CMS application, web development for Adobe extensions and a backoffice to help the processes of a Portuguese surprise escapades company.
+              </p>
+            </div>
+          </div>
+          <div class="border-t border-white/60 pt-6 dark:border-white/10 flex gap-4">
+            <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-yellow-300 text-dark mt-0.5">
+              <Icon name="tabler:briefcase" class="h-5 w-5" />
+            </span>
+            <div>
+              <p class="font-semibold text-page">Software Developer</p>
+              <p class="text-sm text-muted">Glintt Global, Lisbon, Portugal · 2018 – 2022</p>
+              <p class="mt-2 text-sm text-muted">
+                Joined this Portuguese technological company after graduating, to begin applying my knowledge in a professional environment. Started by working on several small projects: a mobile application for internal use at some refineries in Portugal; the backend that supported a mobile application for clients that used GALP fuel stations; the backend for a web application that assigned discounts to electricity and/or natural gas users in Portugal. After that, started a project that consists of a mobile application and respective website that promotes well being and positive habits in companies. Finished as the lead developer at this project.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-  <Features3
-    title="Skills"
-    subtitle="Discover the proficiencies that allow me to help transform businesses."
-    columns={3}
-    defaultIcon="tabler:point-filled"
-    items={[
-      {
-        title: 'Technologies',
-        description: 'Proficient in Typescript, Javascript, C#, HTML and CSS.',
-      },
-      {
-        title: 'Databases',
-        description: 'Experienced in working with both SQL and No-SQL databases.',
-      },
-      {
-        title: 'Frameworks',
-        description: 'Experienced in Angular and NestJS. Knowledgeable in Flutter.',
-      },
-      {
-        title: 'Tools',
-        description: 'Adept in using Linux, Azure DevOps, Git, JIRA and NGINX.',
-      },
-      {
-        title: 'Cloud Platforms',
-        description: 'Proficient in using Azure, GCP, DigitalOcean and Vultr cloud platforms.',
-      },
-      {
-        title: 'Problem Solving',
-        description: 'Adept in breaking down problems into smaller chunks before jumping straight to code.',
-      },
-      {
-        title: 'Communication',
-        description: 'Efficient at communicating with other developers, testers, product owners, clients, users, etc.',
-      },
-      {
-        title: 'Attention to detail',
-        description: 'Diligent in maintaining precision and quality in all work.',
-      },
-      {
-        title: 'Adaptability',
-        description: 'Quick to adapt to new design trends, technologies, and client preferences.',
-      },
-    ]}
-  >
-  </Features3>
-
-  <!--<CallToAction-->
-  <!--  title="Let's work together"-->
-  <!--  subtitle="Ready to transform your business?"-->
-  <!--  actions={[{-->
-  <!--    variant:"primary",-->
-  <!--    text: 'Yes I am',-->
-  <!--    href: '/',-->
-  <!--  }]}-->
-  <!--&gt;-->
-  <!--  <Fragment slot="bg">-->
-  <!--    <div class="absolute inset-0 bg-page dark:bg-transparent"></div>-->
-  <!--  </Fragment>-->
-  <!--</CallToAction>-->
+      <div class="rounded-2xl border border-white/70 bg-white/80 p-8 shadow-xl backdrop-blur dark:border-white/10 dark:bg-slate-950/80">
+        <p class="text-xs uppercase tracking-[0.35em] text-muted mb-1">Skills</p>
+        <p class="text-sm text-muted mb-6">Proficiencies that allow me to help transform businesses.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {[
+            { title: 'Technologies', description: 'Proficient in Typescript, Javascript, C#, HTML and CSS.' },
+            { title: 'Databases', description: 'Experienced in working with both SQL and No-SQL databases.' },
+            { title: 'Frameworks', description: 'Experienced in Angular and NestJS. Knowledgeable in Flutter.' },
+            { title: 'Tools', description: 'Adept in using Linux, Azure DevOps, Git, JIRA and NGINX.' },
+            { title: 'Cloud Platforms', description: 'Proficient in using Azure, GCP, DigitalOcean and Vultr cloud platforms.' },
+            { title: 'Problem Solving', description: 'Adept in breaking down problems into smaller chunks before jumping straight to code.' },
+            { title: 'Communication', description: 'Efficient at communicating with other developers, testers, product owners, clients, users, etc.' },
+            { title: 'Attention to detail', description: 'Diligent in maintaining precision and quality in all work.' },
+            { title: 'Adaptability', description: 'Quick to adapt to new design trends, technologies, and client preferences.' },
+          ].map((skill) => (
+            <div class="rounded-2xl border border-white/70 bg-white/60 p-4 dark:border-white/10 dark:bg-slate-900/60">
+              <p class="font-semibold text-page text-sm">{skill.title}</p>
+              <p class="mt-1 text-xs text-muted">{skill.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>
