@@ -16,7 +16,7 @@ const { post } = Astro.props;
 const image = (await findImage(post.image));
 ---
 
-<article class="transition bg-white p-6 rounded-lg dark:bg-gray-800">
+<article class="transition rounded-2xl border border-white/70 bg-white/80 p-6 shadow-sm backdrop-blur dark:border-white/10 dark:bg-slate-950/80">
   {
     image && (
       <div class="relative md:h-64 bg-gray-400 dark:bg-slate-700 rounded shadow-lg mb-6">
