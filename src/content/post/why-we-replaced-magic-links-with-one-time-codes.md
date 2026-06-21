@@ -1,5 +1,20 @@
-# Why We Replaced Magic Links with One-Time Codes
-
+---
+draft: false
+publishDate: 2026-06-21T19:00:00Z
+title: 'Why We Replaced Magic Links with One-Time Codes'
+excerpt: Embarking on a freelance career in tech is an exciting journey that can open the door to endless opportunities. Whether you’re a college student, a self-taught coder, or a seasoned professional, the road to becoming a successful freelancer is as unique as you are.
+tags:
+  - career
+  - freelance
+metadata:
+  canonical: https://www.lfreiredev.com/starting-a-freelance-career-embrace-your-unique-path
+headings: [
+  { text: 'The problem with putting secrets in URLs', slug: 'problem-with-secrets-in-urls', depth: 2 },
+  { text: 'What we built', slug: 'what-we-built', depth: 2 },
+  { text: 'What this buys us', slug: 'what-this-buys-us', depth: 2 },
+  { text: 'Takeaway', slug: 'takeaway', depth: 2 },
+]
+---
 Magic link authentication looks elegant on the surface. The user enters their email, clicks a link, and they're signed in — no password to remember, no friction. But the elegance hides a structural weakness: the credential that authenticates the user is embedded directly in a URL.
 
 That single design choice creates a surprising amount of exposure. URLs get written to web server access logs, CDN logs, and proxy logs by default. They get cached in browser history. They get accidentally forwarded when a user shares "the email" with a colleague or pastes a screenshot into a support ticket. None of this requires a sophisticated attacker — it just requires the token to exist somewhere a link can travel, and links travel further than anyone expects.
